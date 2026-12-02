@@ -1,0 +1,13 @@
+ticket_id,date,channel,issue,priority,owner,status
+T001,2026-11-18,email,signup error,high,Alex,open
+T002,2026-11-18,chat,billing question,low,Bea,closed
+T003,2026-11-19,email,export bug,medium,Chen,open
+T004,2026-11-19,chat,login issue,medium,Alex,closed
+T005,2026-11-20,email,export bug,high,Chen,open
+T006,2026-11-20,chat,invite error,low,Bea,closed
+T007,2026-11-21,email,billing question,medium,Alex,open
+T008,2026-11-21,chat,signup error,high,Chen,open
+T009,2026-11-22,email,export bug,medium,Bea,closed
+T010,2026-11-22,chat,login issue,high,Alex,open
+T010,2026-11-23,email,invite error,low,Bea,open
+T012,2026-11-23,chat,billing question,medium,Chen,
